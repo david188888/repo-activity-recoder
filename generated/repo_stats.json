@@ -12312,7 +12312,7 @@
   "david188888/david188888": {
     "stars": 0,
     "clones": 361,
-    "views": 16,
+    "views": 17,
     "history": {
       "2026-02-13": {
         "stars": 0,
@@ -13893,11 +13893,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 1
       }
     },
     "last_stars": 0,
-    "last_clones": 151,
-    "last_views": 1
+    "last_clones": 132,
+    "last_views": 2
   },
   "david188888/Memory-Management-Assignment": {
     "stars": 0,
@@ -15480,6 +15485,11 @@
         "views": 0
       },
       "2026-12-29": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-30": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -17088,6 +17098,11 @@
         "stars": 0,
         "clones": 1,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -18678,11 +18693,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
     "last_clones": 10,
-    "last_views": 3
+    "last_views": 2
   },
   "david188888/Paper": {
     "stars": 0,
@@ -20265,6 +20285,11 @@
         "views": 0
       },
       "2026-12-29": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-30": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -21858,6 +21883,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -23448,6 +23478,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -23456,7 +23491,7 @@
   },
   "david188888/2025-MCM-ICM": {
     "stars": 2,
-    "clones": 215,
+    "clones": 216,
     "views": 69,
     "history": {
       "2026-02-13": {
@@ -25038,15 +25073,20 @@
         "stars": 0,
         "clones": 5,
         "views": 3
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 1,
+        "views": 0
       }
     },
     "last_stars": 2,
-    "last_clones": 59,
-    "last_views": 7
+    "last_clones": 60,
+    "last_views": 5
   },
   "david188888/DialogGraph-LLM": {
     "stars": 13,
-    "clones": 218,
+    "clones": 222,
     "views": 201,
     "history": {
       "2026-02-13": {
@@ -26628,11 +26668,16 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 4,
+        "views": 0
       }
     },
     "last_stars": 13,
-    "last_clones": 55,
-    "last_views": 30
+    "last_clones": 59,
+    "last_views": 21
   },
   "david188888/Data-Science-Analyzing-Stocks": {
     "stars": 0,
@@ -28215,6 +28260,11 @@
         "views": 0
       },
       "2026-12-29": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-30": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -29808,6 +29858,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -31395,6 +31450,11 @@
         "views": 0
       },
       "2026-12-29": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-30": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -32988,10 +33048,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 1,
-    "last_clones": 6,
+    "last_clones": 5,
     "last_views": 0
   },
   "euyis1019/Multimodal-Sentiment-Analysis": {
@@ -34577,6 +34642,11 @@
       "2026-12-29": {
         "stars": 0,
         "clones": 2,
+        "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
         "views": 0
       }
     },
@@ -36168,10 +36238,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
-    "last_clones": 8,
+    "last_clones": 7,
     "last_views": 2
   },
   "amphionspace/uvr_service": {
@@ -37833,11 +37908,16 @@
         "stars": 0,
         "clones": 3,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 7,
-    "last_clones": 32,
-    "last_views": 8
+    "last_clones": 31,
+    "last_views": 6
   },
   "david188888/hull-tactical": {
     "stars": 0,
@@ -39420,6 +39500,11 @@
         "views": 0
       },
       "2026-12-29": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-30": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -41013,6 +41098,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -42603,11 +42693,16 @@
         "stars": 0,
         "clones": 48,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
-    "last_clones": 248,
-    "last_views": 3
+    "last_clones": 215,
+    "last_views": 2
   },
   "david188888/sale_forecasting": {
     "stars": 0,
@@ -44190,6 +44285,11 @@
         "views": 0
       },
       "2026-12-29": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-30": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -45933,6 +46033,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 2,
@@ -45941,7 +46046,7 @@
   },
   "david188888/MSMT-FN": {
     "stars": 3,
-    "clones": 104,
+    "clones": 105,
     "views": 26,
     "history": {
       "2026-02-13": {
@@ -47523,10 +47628,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 1,
+        "views": 0
       }
     },
     "last_stars": 3,
-    "last_clones": 8,
+    "last_clones": 9,
     "last_views": 4
   },
   "humbleman24/TradExpert": {
@@ -49110,6 +49220,11 @@
         "views": 0
       },
       "2026-12-29": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-30": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -50703,6 +50818,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -52293,15 +52413,20 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 3,
-    "last_clones": 13,
+    "last_clones": 11,
     "last_views": 1
   },
   "david188888/Unified-Mood-Classification": {
     "stars": 1,
-    "clones": 227,
+    "clones": 229,
     "views": 49,
     "history": {
       "2026-02-13": {
@@ -53883,15 +54008,20 @@
         "stars": 0,
         "clones": 0,
         "views": 3
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 2,
+        "views": 0
       }
     },
     "last_stars": 1,
-    "last_clones": 11,
+    "last_clones": 13,
     "last_views": 3
   },
   "euyis1019/fragrance-recommendation-dataset": {
     "stars": 16,
-    "clones": 112,
+    "clones": 118,
     "views": 126,
     "history": {
       "2026-02-13": {
@@ -55473,10 +55603,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 6,
+        "views": 0
       }
     },
     "last_stars": 11,
-    "last_clones": 19,
+    "last_clones": 25,
     "last_views": 2
   },
   "david188888/Web-Assignment": {
@@ -57060,6 +57195,11 @@
         "views": 0
       },
       "2026-12-29": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
+      },
+      "2026-12-30": {
         "stars": 0,
         "clones": 0,
         "views": 0
@@ -58653,6 +58793,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -60243,11 +60388,16 @@
         "stars": 0,
         "clones": 0,
         "views": 1
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
     "last_clones": 7,
-    "last_views": 5
+    "last_views": 4
   },
   "yuval-reshef/StreamVC": {
     "stars": 85,
@@ -62843,6 +62993,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -62850,7 +63005,7 @@
     "last_views": 0
   },
   "TauricResearch/TradingAgents": {
-    "stars": 127728,
+    "stars": 127901,
     "clones": 0,
     "views": 0,
     "history": {
@@ -63993,9 +64148,14 @@
         "stars": 127,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 173,
+        "clones": 0,
+        "views": 0
       }
     },
-    "last_stars": 127728,
+    "last_stars": 127901,
     "last_clones": 0,
     "last_views": 0
   },
@@ -65048,6 +65208,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 2249,
@@ -65738,6 +65903,11 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
+        "views": 0
       }
     },
     "last_stars": 0,
@@ -65746,7 +65916,7 @@
   },
   "david188888/DDA5001-P1-Report": {
     "stars": 0,
-    "clones": 78,
+    "clones": 79,
     "views": 0,
     "history": {
       "2026-11-12": {
@@ -65983,10 +66153,15 @@
         "stars": 0,
         "clones": 0,
         "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 1,
+        "views": 0
       }
     },
     "last_stars": 0,
-    "last_clones": 9,
+    "last_clones": 10,
     "last_views": 0
   },
   "david188888/DDA5001-Project": {
@@ -66227,6 +66402,11 @@
       "2026-12-29": {
         "stars": 0,
         "clones": 1,
+        "views": 0
+      },
+      "2026-12-30": {
+        "stars": 0,
+        "clones": 0,
         "views": 0
       }
     },
